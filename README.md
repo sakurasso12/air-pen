@@ -64,6 +64,7 @@ You need JDK 17 and the Android SDK (`build-tools;36.0.0`, `platforms;android-36
 ```bash
 ./build.sh                      # → airpen.apk, signed with a local debug key
 adb install -r airpen.apk
+RELEASE=1 ./build.sh            # release build, signed with ~/airpen-release.jks (asks for the password)
 ```
 
 `build.sh` runs `aapt2 → javac → d8 → zipalign → apksigner` and takes a few seconds.
