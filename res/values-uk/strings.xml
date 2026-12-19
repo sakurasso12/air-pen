@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_desc">Показує курсор, яким керуєш пером S Pen у повітрі (затисни кнопку пера й веди), робить тап коротким натисканням і свайп маханням.</string>
+    <string name="tagline">Керуй телефоном пером S Pen у повітрі</string>
+
+    <string name="setup_title">Налаштування</string>
+    <string name="step_bt">Доступ до Bluetooth</string>
+    <string name="step_bt_hint">Потрібен, щоб отримувати рух пера.</string>
+    <string name="step_service">Служба спеціальних можливостей</string>
+    <string name="step_service_hint">Малює курсор і робить тапи та свайпи. Знайди у списку «Air Pen Cursor» і ввімкни.</string>
+    <string name="step_service_restricted">Перемикач сірий? Налаштування → Застосунки → Air Pen → ⋮ → Дозволити обмежені налаштування, і спробуй знову.</string>
+    <string name="step_pen">Перо S Pen</string>
+    <string name="pen_connected">Підключено — готово</string>
+    <string name="pen_connecting">Підключаюсь…</string>
+    <string name="pen_in_slot">У слоті. Витягни, щоб почати</string>
+    <string name="pen_not_found">Не знайдено. Перевір, що Air actions увімкнено, і перепідключи</string>
+    <string name="pen_off">Чекаю на службу</string>
+    <string name="btn_allow">Дозволити</string>
+    <string name="btn_open">Відкрити</string>
+    <string name="btn_reconnect">Перепідключити</string>
+
+    <string name="howto_title">Як керувати</string>
+    <string name="g_tap">Коротко натисни</string>
+    <string name="g_tap_d">Тап у місці курсора</string>
+    <string name="g_move">Затисни й веди</string>
+    <string name="g_move_d">Рух курсора (синій режим)</string>
+    <string name="g_mode">Затисни й тримай ≈0,6 с</string>
+    <string name="g_mode_d">Перемкнути курсор ⇄ гортання. Телефон вібрує</string>
+    <string name="g_swipe">Затисни, махни, відпусти</string>
+    <string name="g_swipe_d">Свайп у той бік (рожевий режим). Вгору = наступне відео</string>
+    <string name="g_slot">Перо в слоті</string>
+    <string name="g_slot_d">Курсор ховається, доки не витягнеш</string>
+    <string name="mode_now_cursor">Зараз: 🔵 режим курсора</string>
+    <string name="mode_now_scroll">Зараз: 🩷 режим гортання</string>
+
+    <string name="airact_title">Вимкни жести Samsung</string>
+    <string name="airact_body">Air actions від Samsung слухають ту саму кнопку й заважають. У налаштуваннях S Pen натисни на слова «Air actions» (перемикач лиши УВІМКНЕНИМ — без нього перо відключиться), далі в «Натискання й утримання кнопки пера» і в кожній «Дії в будь-якому місці» постав «Немає».</string>
+    <string name="btn_spen_settings">Відкрити налаштування S Pen</string>
+
+    <string name="settings_title">Параметри</string>
+    <string name="s_speed">Швидкість курсора</string>
+    <string name="s_smooth">Плавність</string>
+    <string name="s_accel">Прискорення</string>
+    <string name="t_vertical">Тільки вертикальні свайпи (TikTok, Reels, Shorts)</string>
+    <string name="t_tap">Коротке натискання = тап</string>
+    <string name="t_invx">Інвертувати рух по горизонталі</string>
+    <string name="t_invy">Інвертувати рух по вертикалі</string>
+
+    <string name="calib_title">Калібрування свайпів</string>
+    <string name="calib_body">Якщо свайпи йдуть не туди — навчи застосунок твоєму маханню: по 3 рази в кожен бік, секунд 30.</string>
+    <string name="btn_calib">Почати калібрування</string>
+    <string name="btn_cancel">Скасувати</string>
+    <string name="calib_prompt">%1$d / %2$d\nЗатисни кнопку, махни %3$s, відпусти</string>
+    <string name="calib_done">Калібрування збережено ✓</string>
+    <string name="dir_up">ВГОРУ ⬆️</string>
+    <string name="dir_down">ВНИЗ ⬇️</string>
+    <string name="dir_left">ВЛІВО ⬅️</string>
+    <string name="dir_right">ВПРАВО ➡️</string>
+
+    <string name="diag_title">Діагностика</string>
+    <string name="diag_show">Показати</string>
+    <string name="diag_hide">Сховати</string>
+    <string name="t_cccd">Писати CCCD самим (якщо дані не приходять)</string>
+    <string name="t_raw">Експеримент: потік сирих сенсорів</string>
+    <string name="footer">Працює з перами S Pen з Bluetooth (Galaxy S22–S24 Ultra, Note10/Note20, Galaxy Tab S). Не пов\'язано із Samsung.</string>
+</resources>

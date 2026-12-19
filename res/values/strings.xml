@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Air Pen</string>
+    <string name="service_label">Air Pen Cursor</string>
+    <string name="service_desc">Shows a cursor you move with the S Pen in the air (hold the pen button and move), taps on a short press and swipes on a flick.</string>
+    <string name="tagline">Control your phone with the S Pen in the air</string>
+
+    <string name="setup_title">Setup</string>
+    <string name="step_bt">Bluetooth access</string>
+    <string name="step_bt_hint">Lets the app receive the pen\'s motion.</string>
+    <string name="step_service">Accessibility service</string>
+    <string name="step_service_hint">Draws the cursor and performs taps and swipes. Find “Air Pen Cursor” in the list and turn it on.</string>
+    <string name="step_service_restricted">Switch greyed out? Settings → Apps → Air Pen → ⋮ → Allow restricted settings, then try again.</string>
+    <string name="step_pen">S Pen</string>
+    <string name="pen_connected">Connected — ready</string>
+    <string name="pen_connecting">Connecting…</string>
+    <string name="pen_in_slot">In the slot. Take it out to start</string>
+    <string name="pen_not_found">Not found. Make sure Air actions is on, then reconnect</string>
+    <string name="pen_off">Waiting for the service</string>
+    <string name="btn_allow">Allow</string>
+    <string name="btn_open">Open</string>
+    <string name="btn_reconnect">Reconnect</string>
+
+    <string name="howto_title">How to use</string>
+    <string name="g_tap">Short press</string>
+    <string name="g_tap_d">Tap where the cursor is</string>
+    <string name="g_move">Hold and move</string>
+    <string name="g_move_d">Move the cursor (blue mode)</string>
+    <string name="g_mode">Hold still ≈0.6 s</string>
+    <string name="g_mode_d">Switch cursor ⇄ scrolling. The phone vibrates</string>
+    <string name="g_swipe">Hold, flick, release</string>
+    <string name="g_swipe_d">Swipe that way (pink mode). Up = next video</string>
+    <string name="g_slot">Pen in the slot</string>
+    <string name="g_slot_d">The cursor hides until you take it out</string>
+    <string name="mode_now_cursor">Now: 🔵 cursor mode</string>
+    <string name="mode_now_scroll">Now: 🩷 scrolling mode</string>
+
+    <string name="airact_title">Turn off Samsung\'s pen gestures</string>
+    <string name="airact_body">Samsung\'s Air actions listen to the same button and get in the way. In S Pen settings tap the words “Air actions” (keep its switch ON — without it the pen disconnects), then set “Press and hold Pen button” and every “Anywhere action” to None.</string>
+    <string name="btn_spen_settings">Open S Pen settings</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="s_speed">Cursor speed</string>
+    <string name="s_smooth">Smoothness</string>
+    <string name="s_accel">Acceleration</string>
+    <string name="t_vertical">Vertical swipes only (TikTok, Reels, Shorts)</string>
+    <string name="t_tap">Short press taps</string>
+    <string name="t_invx">Invert horizontal movement</string>
+    <string name="t_invy">Invert vertical movement</string>
+
+    <string name="calib_title">Swipe calibration</string>
+    <string name="calib_body">If swipes go the wrong way, teach the app how you flick: 3 flicks in each direction, about 30 seconds.</string>
+    <string name="btn_calib">Start calibration</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="calib_prompt">%1$d / %2$d\nHold the button, flick %3$s, release</string>
+    <string name="calib_done">Calibration saved ✓</string>
+    <string name="dir_up">UP ⬆️</string>
+    <string name="dir_down">DOWN ⬇️</string>
+    <string name="dir_left">LEFT ⬅️</string>
+    <string name="dir_right">RIGHT ➡️</string>
+
+    <string name="diag_title">Diagnostics</string>
+    <string name="diag_show">Show</string>
+    <string name="diag_hide">Hide</string>
+    <string name="t_cccd">Write CCCD myself (if no data arrives)</string>
+    <string name="t_raw">Experiment: raw sensor stream</string>
+    <string name="footer">Works with S Pens that have Bluetooth (Galaxy S22–S24 Ultra, Note10/Note20, Galaxy Tab S). Not affiliated with Samsung.</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Перо по діагоналі + кільце курсора з "хвилями руху" -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- корпус пера -->
+    <path android:fillColor="#E8ECF3"
+        android:pathData="M64,30 L78,44 L50,72 L36,58 Z" />
+    <!-- кнопка пера -->
+    <path android:fillColor="#5CB2FF"
+        android:pathData="M60,44 L64,48 L58,54 L54,50 Z" />
+    <!-- кінчик -->
+    <path android:fillColor="#9AA3B2"
+        android:pathData="M36,58 L50,72 L32,78 Z" />
+    <!-- кільце курсора -->
+    <path android:strokeColor="#FF79B8" android:strokeWidth="4" android:fillColor="#00000000"
+        android:pathData="M30,40 m-8,0 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0" />
+    <!-- хвилі руху -->
+    <path android:strokeColor="#5CB2FF" android:strokeWidth="3" android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M76,26 Q84,30 86,38" />
+    <path android:strokeColor="#5CB2FF" android:strokeWidth="3" android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M78,18 Q92,24 94,38" />
+</vector>
